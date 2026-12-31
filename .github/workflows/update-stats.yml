@@ -87,10 +87,10 @@ jobs:
 
           new_block = (
               "<!-- STATS-START -->\n"
-              f"[![Total Stars](https://img.shields.io/badge/Total%20Stars-{stars}-FFD93D?style=flat&logo=github&logoColor=white)](https://github.com/sadjjk)\n"
-              f"[![Followers](https://img.shields.io/badge/Followers-{followers}-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/sadjjk?tab=followers)\n"
-              f"[![Public Repos](https://img.shields.io/badge/Public%20Repos-{repos}-2EA44F?style=flat&logo=github&logoColor=white)](https://github.com/sadjjk?tab=repositories)\n"
-              "<!-- STATS-END -->"
+              f"  <a href=\"https://github.com/sadjjk\"><img src=\"https://img.shields.io/badge/Total%20Stars-{stars}-FFD93D?style=for-the-badge&logo=github&logoColor=white\" alt=\"Total Stars\" /></a>\n"
+              f"  <a href=\"https://github.com/sadjjk?tab=followers\"><img src=\"https://img.shields.io/badge/Followers-{followers}-4C8BF5?style=for-the-badge&logo=github&logoColor=white\" alt=\"Followers\" /></a>\n"
+              f"  <a href=\"https://github.com/sadjjk?tab=repositories\"><img src=\"https://img.shields.io/badge/Public%20Repos-{repos}-2EA44F?style=for-the-badge&logo=github&logoColor=white\" alt=\"Public Repos\" /></a>\n"
+              "  <!-- STATS-END -->"
           )
 
           with open('README.md', 'r', encoding='utf-8') as f:

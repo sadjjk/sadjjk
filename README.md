@@ -48,9 +48,81 @@
   <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
 </p>
 
+<a href="https://video.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-video.webp" alt="今日追剧" /></a>
+
+<h3><img src="https://img.shields.io/badge/02-f59e0b?style=flat-square" alt="02" />&nbsp;&nbsp;今日追剧</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/%E4%BA%94%E5%A4%A7%E5%B9%B3%E5%8F%B0%E6%A6%9C%E5%8D%95-f59e0b?style=flat-square" alt="五大平台榜单" />
+  <img src="https://img.shields.io/badge/4%2B_%E7%BD%91%E7%9B%98-d97706?style=flat-square" alt="4+ 网盘" />
+  <img src="https://img.shields.io/badge/500%2B_%E5%BD%B1%E5%8D%95-1f2937?style=flat-square" alt="500+ 影单" />
+</p>
+
+> 五大平台榜单每日自动更新，想追的剧一键直达。
+
+聚合 B站、豆瓣、腾讯、优酷、爱奇艺实时榜首与精选片单，告别剧荒，打开就能挑今天看什么。
+
+<p>
+  <a href="https://video.jinyuai.top"><img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E7%89%87%E5%8D%95-video.jinyuai.top-f59e0b?style=for-the-badge" alt="打开片单" /></a>
+</p>
+
+<br clear="both" />
+
+<p align="center">
+  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
+</p>
+
+<a href="https://music.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-music.webp" alt="今日听歌" /></a>
+
+<h3><img src="https://img.shields.io/badge/03-10b981?style=flat-square" alt="03" />&nbsp;&nbsp;今日听歌 · 今语云音乐</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/%E5%A4%8D%E5%8F%A4%E6%8B%9F%E7%89%A9%E9%9D%A2%E6%9D%BF-10b981?style=flat-square" alt="复古拟物面板" />
+  <img src="https://img.shields.io/badge/%E5%A4%9A%E5%B9%B3%E5%8F%B0%E8%81%9A%E5%90%88-059669?style=flat-square" alt="多平台聚合" />
+  <img src="https://img.shields.io/badge/%E6%8C%89%E4%B8%8B%E5%8D%B3%E5%93%8D-1f2937?style=flat-square" alt="按下即响" />
+</p>
+
+> 摸鱼要配 BGM，挑一张歌单，按下就响。
+
+把音乐播放器做成桌面复古硬件控制台——示波器、金属旋钮与多平台榜单歌单，随手一按即刻开听。
+
+<p>
+  <a href="https://music.jinyuai.top"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%88%BB%E5%BC%80%E5%90%AC-music.jinyuai.top-10b981?style=for-the-badge" alt="立刻开听" /></a>
+</p>
+
+<br clear="both" />
+
+<p align="center">
+  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
+</p>
+
+<a href="https://bili.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-bili.webp" alt="B站解析下载" /></a>
+
+<h3><img src="https://img.shields.io/badge/04-00aeec?style=flat-square" alt="04" />&nbsp;&nbsp;B站解析下载</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/%E5%8E%9F%E7%94%BB%E6%9E%81%E9%80%9F%E4%B8%8B%E8%BD%BD-00aeec?style=flat-square&logo=bilibili&logoColor=white" alt="原画极速下载" />
+  <img src="https://img.shields.io/badge/%E8%B6%85%E6%B8%85%E8%A7%A3%E6%9E%90-fb7299?style=flat-square" alt="超清解析" />
+  <img src="https://img.shields.io/badge/%E7%95%AA%E5%89%A7%E6%95%B4%E5%AD%A3%E6%89%B9%E9%87%8F-1f2937?style=flat-square" alt="番剧整季批量" />
+</p>
+
+> 粘贴链接即解析，超清画质一键保存，番剧整季批量下。
+
+支持视频/番剧链接、分享文案、BV 号与关键词解析，干净直达不绕路。
+
+<p>
+  <a href="https://bili.jinyuai.top"><img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%E8%A7%A3%E6%9E%90-bili.jinyuai.top-00aeec?style=for-the-badge&logo=bilibili&logoColor=white" alt="前往解析" /></a>
+</p>
+
+<br clear="both" />
+
+<p align="center">
+  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
+</p>
+
 <a href="https://motion.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-motion.webp" alt="Motion Prompt 中文版" /></a>
 
-<h3><img src="https://img.shields.io/badge/02-d97706?style=flat-square" alt="02" />&nbsp;&nbsp;Motion Prompt 中文版</h3>
+<h3><img src="https://img.shields.io/badge/05-d97706?style=flat-square" alt="05" />&nbsp;&nbsp;Motion Prompt 中文版</h3>
 
 <p>
   <img src="https://img.shields.io/badge/646_%E4%B8%AA%E5%8A%A8%E6%95%88-d97706?style=flat-square" alt="646 个动效" />
@@ -75,7 +147,7 @@
 
 <a href="https://www.jinyuai.top/obsidian-daily-jots/"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-daily-jots.webp" alt="今日随手记" /></a>
 
-<h3><img src="https://img.shields.io/badge/03-7c3aed?style=flat-square" alt="03" />&nbsp;&nbsp;今日随手记 · obsidian-daily-jots</h3>
+<h3><img src="https://img.shields.io/badge/06-7c3aed?style=flat-square" alt="06" />&nbsp;&nbsp;今日随手记 · obsidian-daily-jots</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Obsidian_Plugin-7c3aed?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian Plugin" />
@@ -90,78 +162,6 @@
 <p>
   <a href="https://www.jinyuai.top/obsidian-daily-jots/"><img src="https://img.shields.io/badge/%E4%BA%A7%E5%93%81%E4%B8%BB%E9%A1%B5-%E7%AB%8B%E5%8D%B3%E6%9F%A5%E7%9C%8B-7c3aed?style=for-the-badge" alt="产品主页" /></a>
   <a href="https://github.com/sadjjk/obsidian-daily-jots"><img src="https://img.shields.io/badge/GitHub-%E5%BC%80%E6%BA%90%E4%BB%93%E5%BA%93-24292f?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
-
-<br clear="both" />
-
-<p align="center">
-  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
-</p>
-
-<a href="https://video.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-video.webp" alt="今日追剧" /></a>
-
-<h3><img src="https://img.shields.io/badge/04-f59e0b?style=flat-square" alt="04" />&nbsp;&nbsp;今日追剧</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/%E4%BA%94%E5%A4%A7%E5%B9%B3%E5%8F%B0%E6%A6%9C%E5%8D%95-f59e0b?style=flat-square" alt="五大平台榜单" />
-  <img src="https://img.shields.io/badge/4%2B_%E7%BD%91%E7%9B%98-d97706?style=flat-square" alt="4+ 网盘" />
-  <img src="https://img.shields.io/badge/500%2B_%E5%BD%B1%E5%8D%95-1f2937?style=flat-square" alt="500+ 影单" />
-</p>
-
-> 五大平台榜单每日自动更新，想追的剧一键直达。
-
-聚合 B站、豆瓣、腾讯、优酷、爱奇艺实时榜首与精选片单，告别剧荒，打开就能挑今天看什么。
-
-<p>
-  <a href="https://video.jinyuai.top"><img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E7%89%87%E5%8D%95-video.jinyuai.top-f59e0b?style=for-the-badge" alt="打开片单" /></a>
-</p>
-
-<br clear="both" />
-
-<p align="center">
-  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
-</p>
-
-<a href="https://music.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-music.webp" alt="今日听歌" /></a>
-
-<h3><img src="https://img.shields.io/badge/05-10b981?style=flat-square" alt="05" />&nbsp;&nbsp;今日听歌 · 今语云音乐</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/%E5%A4%8D%E5%8F%A4%E6%8B%9F%E7%89%A9%E9%9D%A2%E6%9D%BF-10b981?style=flat-square" alt="复古拟物面板" />
-  <img src="https://img.shields.io/badge/%E5%A4%9A%E5%B9%B3%E5%8F%B0%E8%81%9A%E5%90%88-059669?style=flat-square" alt="多平台聚合" />
-  <img src="https://img.shields.io/badge/%E6%8C%89%E4%B8%8B%E5%8D%B3%E5%93%8D-1f2937?style=flat-square" alt="按下即响" />
-</p>
-
-> 摸鱼要配 BGM，挑一张歌单，按下就响。
-
-把音乐播放器做成桌面复古硬件控制台——示波器、金属旋钮与多平台榜单歌单，随手一按即刻开听。
-
-<p>
-  <a href="https://music.jinyuai.top"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%88%BB%E5%BC%80%E5%90%AC-music.jinyuai.top-10b981?style=for-the-badge" alt="立刻开听" /></a>
-</p>
-
-<br clear="both" />
-
-<p align="center">
-  <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
-</p>
-
-<a href="https://bili.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-bili.webp" alt="B站解析下载" /></a>
-
-<h3><img src="https://img.shields.io/badge/06-00aeec?style=flat-square" alt="06" />&nbsp;&nbsp;B站解析下载</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/%E5%8E%9F%E7%94%BB%E6%9E%81%E9%80%9F%E4%B8%8B%E8%BD%BD-00aeec?style=flat-square&logo=bilibili&logoColor=white" alt="原画极速下载" />
-  <img src="https://img.shields.io/badge/%E8%B6%85%E6%B8%85%E8%A7%A3%E6%9E%90-fb7299?style=flat-square" alt="超清解析" />
-  <img src="https://img.shields.io/badge/%E7%95%AA%E5%89%A7%E6%95%B4%E5%AD%A3%E6%89%B9%E9%87%8F-1f2937?style=flat-square" alt="番剧整季批量" />
-</p>
-
-> 粘贴链接即解析，超清画质一键保存，番剧整季批量下。
-
-支持视频/番剧链接、分享文案、BV 号与关键词解析，干净直达不绕路。
-
-<p>
-  <a href="https://bili.jinyuai.top"><img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%E8%A7%A3%E6%9E%90-bili.jinyuai.top-00aeec?style=for-the-badge&logo=bilibili&logoColor=white" alt="前往解析" /></a>
 </p>
 
 <br clear="both" />

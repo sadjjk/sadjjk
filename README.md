@@ -7,9 +7,9 @@
 <p align="center">
   <a href="https://www.jinyuai.top"><img src="https://img.shields.io/badge/HOME-www.jinyuai.top-ff6a38?style=for-the-badge&logo=cloudflare&logoColor=white" alt="www.jinyuai.top" /></a>
   <!-- STATS-START -->
-  <a href="https://github.com/sadjjk"><img src="https://img.shields.io/badge/Total%20Stars-89-FFD93D?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars" /></a>
-  <a href="https://github.com/sadjjk?tab=followers"><img src="https://img.shields.io/badge/Followers-12-4C8BF5?style=for-the-badge&logo=github&logoColor=white" alt="Followers" /></a>
-  <a href="https://github.com/sadjjk?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-35-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" /></a>
+  <a href="https://github.com/sadjjk"><img src="https://img.shields.io/badge/Total%20Stars-108-FFD93D?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars" /></a>
+  <a href="https://github.com/sadjjk?tab=followers"><img src="https://img.shields.io/badge/Followers-10-4C8BF5?style=for-the-badge&logo=github&logoColor=white" alt="Followers" /></a>
+  <a href="https://github.com/sadjjk?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-42-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" /></a>
   <!-- STATS-END -->
 </p>
 

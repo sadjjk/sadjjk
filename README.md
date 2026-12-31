@@ -34,7 +34,7 @@
   <img src="https://img.shields.io/badge/%E4%BA%BA%E6%9C%BA%E6%89%B9%E6%B3%A8-374151?style=flat-square" alt="人机批注" />
 </p>
 
-> 把网页从云端赎回来，放进你的藏书阁，随时划重点。
+<p>┃&nbsp;&nbsp;<em>把网页从云端赎回来，放进你的藏书阁，随时划重点。</em></p>
 
 在你的 AI 里发条链接，原文、原图与精选热评直接落盘本地硬盘；离线剪藏墙优雅重读，人和 AI 读写同一份本地文件。
 
@@ -48,7 +48,7 @@
   <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
 </p>
 
-<a href="https://video.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-video.webp" alt="今日追剧" /></a>
+<a href="https://video.jinyuai.top"><img align="left" width="420" src="https://file.sadjjk.cn/file/github-profile/card-video.webp" alt="今日追剧" /></a>
 
 <h3><img src="https://img.shields.io/badge/02-f59e0b?style=flat-square" alt="02" />&nbsp;&nbsp;今日追剧</h3>
 
@@ -58,7 +58,7 @@
   <img src="https://img.shields.io/badge/500%2B_%E5%BD%B1%E5%8D%95-1f2937?style=flat-square" alt="500+ 影单" />
 </p>
 
-> 五大平台榜单每日自动更新，想追的剧一键直达。
+<p>┃&nbsp;&nbsp;<em>五大平台榜单每日自动更新，想追的剧一键直达。</em></p>
 
 聚合 B站、豆瓣、腾讯、优酷、爱奇艺实时榜首与精选片单，告别剧荒，打开就能挑今天看什么。
 
@@ -82,7 +82,7 @@
   <img src="https://img.shields.io/badge/%E6%8C%89%E4%B8%8B%E5%8D%B3%E5%93%8D-1f2937?style=flat-square" alt="按下即响" />
 </p>
 
-> 摸鱼要配 BGM，挑一张歌单，按下就响。
+<p>┃&nbsp;&nbsp;<em>摸鱼要配 BGM，挑一张歌单，按下就响。</em></p>
 
 把音乐播放器做成桌面复古硬件控制台——示波器、金属旋钮与多平台榜单歌单，随手一按即刻开听。
 
@@ -96,7 +96,7 @@
   <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
 </p>
 
-<a href="https://bili.jinyuai.top"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-bili.webp" alt="B站解析下载" /></a>
+<a href="https://bili.jinyuai.top"><img align="left" width="420" src="https://file.sadjjk.cn/file/github-profile/card-bili.webp" alt="B站解析下载" /></a>
 
 <h3><img src="https://img.shields.io/badge/04-00aeec?style=flat-square" alt="04" />&nbsp;&nbsp;B站解析下载</h3>
 
@@ -106,7 +106,7 @@
   <img src="https://img.shields.io/badge/%E7%95%AA%E5%89%A7%E6%95%B4%E5%AD%A3%E6%89%B9%E9%87%8F-1f2937?style=flat-square" alt="番剧整季批量" />
 </p>
 
-> 粘贴链接即解析，超清画质一键保存，番剧整季批量下。
+<p>┃&nbsp;&nbsp;<em>粘贴链接即解析，超清画质一键保存，番剧整季批量下。</em></p>
 
 支持视频/番剧链接、分享文案、BV 号与关键词解析，干净直达不绕路。
 
@@ -130,7 +130,7 @@
   <img src="https://img.shields.io/badge/MIT_%E5%BC%80%E6%BA%90-1f2937?style=flat-square" alt="MIT 开源" />
 </p>
 
-> 动效看得见，Prompt 一键复制，成为 AI 的视觉创意总监。
+<p>┃&nbsp;&nbsp;<em>动效看得见，Prompt 一键复制，成为 AI 的视觉创意总监。</em></p>
 
 覆盖界面与网页、动态图形、剪辑与摄影、审美风格四大类，每个都有动态示例与参考实现，支持 Claude Code / Codex 直接调用。
 
@@ -145,7 +145,7 @@
   <img src="https://file.sadjjk.cn/file/github-profile/divider.svg" width="100%" alt="" />
 </p>
 
-<a href="https://www.jinyuai.top/obsidian-daily-jots/"><img align="right" width="420" src="https://file.sadjjk.cn/file/github-profile/card-daily-jots.webp" alt="今日随手记" /></a>
+<a href="https://www.jinyuai.top/obsidian-daily-jots/"><img align="left" width="420" src="https://file.sadjjk.cn/file/github-profile/card-daily-jots.webp" alt="今日随手记" /></a>
 
 <h3><img src="https://img.shields.io/badge/06-7c3aed?style=flat-square" alt="06" />&nbsp;&nbsp;今日随手记 · obsidian-daily-jots</h3>
 
@@ -155,7 +155,7 @@
   <img src="https://img.shields.io/badge/%E6%97%A0_AI_%E4%B8%AD%E8%BD%AC-1f2937?style=flat-square" alt="无 AI 中转" />
 </p>
 
-> 聊天即日记，链接即笔记，发出去就是你的了。
+<p>┃&nbsp;&nbsp;<em>聊天即日记，链接即笔记，发出去就是你的了。</em></p>
 
 通过自建官方聊天机器人渠道，把消息、附件、网页与云文档原样剪藏进本地 Obsidian Vault，留在本地永不过期。
 
